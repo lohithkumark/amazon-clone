@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-100 text-gray-800;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Premium Theme */
+
+:root {
+  --primary: #0f172a;   /* slate-900 */
+  --accent: #2563eb;    /* blue-600 */
+  --soft: #f8fafc;      /* gray-50 */
+}
+
+/* Glass effect */
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.75);
+}
+/* Dark mode */
+.dark body {
+  @apply bg-slate-900 text-slate-100;
+}
